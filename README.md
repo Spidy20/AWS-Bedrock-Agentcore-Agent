@@ -1,7 +1,7 @@
 ## 🚀 AWS Bedrock AgentCore Tutorial: Deploy Your First FinTech Agent Step-By-Step! 
 
 
-![Tutorial Thumbnail](https://github.com/Spidy20/Sagemaker-Tutorials/blob/master/Tutorial%20-%204%20Serverless%20SKlearn%20Inference/yt_thumbnail.jpg)
+![Tutorial Thumbnail](https://github.com/Spidy20/AWS-Bedrock-Agentcore-Agent/blob/main/Bedrock-Agentcore-Thubnail.png)
 
 [Watch the Tutorial here ►](https://youtu.be/vqQxtVqEtRw)
 
